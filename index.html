@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ดาวน์โหลด Picky</title>
+  <meta name="description" content="ดาวน์โหลดแอปแชต Picky สำหรับ Windows, Android และ iPhone">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="picky_icon.png">
+  <!-- Download page for the public repo summell465-droid/picky-download (D20).
+       Source: site/download/ in the app repo. No trackers, no outside fonts. -->
+  <style>
+    :root {
+      --bg: #f6f2fb;
+      --card: #ffffff;
+      --text: #2a2136;
+      --muted: #6c6280;
+      --accent: #7a4fd0;
+      --accent-dark: #5e37ad;
+      --line: #e6def3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #17121f;
+        --card: #221a2d;
+        --text: #f1ecf8;
+        --muted: #b3a8c4;
+        --accent: #a07ee6;
+        --accent-dark: #8a63dc;
+        --line: #352a44;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Noto Sans Thai", "Leelawadee UI", Tahoma, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 56px; }
+    header { text-align: center; margin-bottom: 32px; }
+    header img { width: 112px; height: 112px; border-radius: 26px; }
+    h1 { margin: 12px 0 4px; font-size: 2rem; }
+    .lead { margin: 0; color: var(--muted); }
+    .version { margin-top: 8px; font-size: .9rem; color: var(--muted); min-height: 1.4em; }
+    .cards { display: grid; gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 22px;
+    }
+    .card.suggested { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent); }
+    .card h2 { margin: 0 0 4px; font-size: 1.25rem; display: flex; align-items: center; gap: 10px; }
+    .tag {
+      font-size: .75rem; font-weight: 600; color: #fff; background: var(--accent);
+      border-radius: 999px; padding: 2px 10px; display: none;
+    }
+    .card.suggested .tag { display: inline-block; }
+    .card p { margin: 0 0 12px; color: var(--muted); }
+    .button {
+      display: inline-block; text-decoration: none; font-weight: 600;
+      background: var(--accent); color: #fff; border-radius: 12px; padding: 12px 22px;
+    }
+    .button:hover, .button:focus-visible { background: var(--accent-dark); }
+    details { margin-top: 14px; }
+    summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+    ol { margin: 8px 0 0; padding-left: 1.4em; }
+    li { margin: 4px 0; }
+    kbd {
+      font-family: inherit; font-size: .9em; border: 1px solid var(--line);
+      border-bottom-width: 2px; border-radius: 6px; padding: 0 6px; background: var(--bg);
+    }
+    footer { margin-top: 32px; text-align: center; font-size: .9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="picky_icon.png" alt="" width="112" height="112">
+    <h1>Picky</h1>
+    <p class="lead">แอปแชตของร้าน · เข้าสู่ระบบด้วยบัญชีที่ร้านให้</p>
+    <p class="version" id="version"></p>
+  </header>
+
+  <div class="cards">
+    <section class="card" id="windows">
+      <h2>Windows <span class="tag">เครื่องนี้</span></h2>
+      <p>Windows 10 หรือ 11 · ติดตั้งครั้งเดียว แล้วอัปเดตเองทุกครั้งที่เปิด</p>
+      <a class="button" href="https://github.com/summell465-droid/picky-download/releases/latest/download/Picky-Setup.exe">ดาวน์โหลดสำหรับ Windows</a>
+      <details>
+        <summary>วิธีติดตั้ง</summary>
+        <ol>
+          <li>เปิดไฟล์ <b>Picky-Setup.exe</b> ที่ดาวน์โหลดมา (ถ้าเบราว์เซอร์ถาม ให้กด <kbd>เก็บไว้</kbd> / <kbd>Keep</kbd>)</li>
+          <li>ถ้าขึ้นหน้าจอสีน้ำเงิน “Windows protected your PC” ให้กด <kbd>More info</kbd> แล้วกด <kbd>Run anyway</kbd> (ขึ้นแค่ครั้งแรก)</li>
+          <li>รอดาวน์โหลดสักครู่ Picky จะเปิดขึ้นมาเอง และมีไอคอนบนเดสก์ท็อปกับเมนู Start</li>
+          <li>ครั้งต่อไปเปิดจากไอคอน Picky ถ้ามีเวอร์ชันใหม่จะอัปเดตให้ก่อนเปิด</li>
+        </ol>
+        <p style="margin-top:8px">ถอนการติดตั้ง: การตั้งค่า → แอป → Picky → ถอนการติดตั้ง</p>
+      </details>
+    </section>
+
+    <section class="card" id="android">
+      <h2>Android <span class="tag">เครื่องนี้</span></h2>
+      <p>Android 7 ขึ้นไป · ไฟล์ติดตั้ง APK</p>
+      <a class="button" href="https://github.com/summell465-droid/picky-download/releases/latest/download/Picky.apk">ดาวน์โหลดสำหรับ Android</a>
+      <details>
+        <summary>วิธีติดตั้ง</summary>
+        <ol>
+          <li>กดดาวน์โหลด แล้วเปิดไฟล์ <b>Picky.apk</b></li>
+          <li>ถ้ามือถือถาม ให้อนุญาต “ติดตั้งแอปที่ไม่รู้จัก” สำหรับเบราว์เซอร์ แล้วกด <kbd>ติดตั้ง</kbd></li>
+          <li>ถ้าเคยลงแอปทดสอบ TVP Chat ไว้ ให้ลบแอปเก่าก่อน</li>
+          <li>มีเวอร์ชันใหม่ แอปจะขึ้นแถบให้กดดาวน์โหลด</li>
+        </ol>
+      </details>
+    </section>
+
+    <section class="card" id="iphone">
+      <h2>iPhone / iPad <span class="tag">เครื่องนี้</span></h2>
+      <p>ติดตั้งผ่านแอป TestFlight ของ Apple · อัปเดตผ่าน TestFlight</p>
+      <a class="button" href="https://testflight.apple.com/join/wzGRqPG1">เปิดลิงก์ TestFlight</a>
+      <details>
+        <summary>วิธีติดตั้ง</summary>
+        <ol>
+          <li>ติดตั้งแอป <b>TestFlight</b> จาก App Store ก่อน</li>
+          <li>กลับมากดปุ่มด้านบนบน iPhone แล้วกด <kbd>Accept</kbd> และ <kbd>Install</kbd></li>
+        </ol>
+      </details>
+    </section>
+  </div>
+
+  <footer>ใช้งานไม่ได้หรือไม่มีบัญชี ติดต่อผู้จัดการร้าน</footer>
+</main>
+<script>
+  // Highlight this device's card and move it to the top.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var id = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'iphone'
+      : /Android/.test(ua) ? 'android'
+      : /Windows/.test(ua) ? 'windows' : null;
+    if (!id) return;
+    var card = document.getElementById(id);
+    card.classList.add('suggested');
+    card.parentNode.insertBefore(card, card.parentNode.firstChild);
+  })();
+  // Show the newest version (GitHub's public API; nothing is sent about the visitor).
+  fetch('https://api.github.com/repos/summell465-droid/picky-download/releases/latest')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (release) {
+      if (!release || !release.tag_name) return;
+      var date = release.published_at ? new Date(release.published_at).toLocaleDateString('th-TH', { dateStyle: 'medium' }) : '';
+      document.getElementById('version').textContent =
+        'เวอร์ชันล่าสุด ' + release.tag_name.replace(/^v/, '') + (date ? ' · ' + date : '');
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>
