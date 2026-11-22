@@ -1,6 +1,6 @@
-# Picky — ดาวน์โหลด
+# Tiner (เดิม Picky) — ดาวน์โหลด
 
-หน้าเว็บดาวน์โหลดแอปแชต Picky ของร้าน: **https://summell465-droid.github.io/picky-download/**
+หน้าเว็บดาวน์โหลดแอปแชต Tiner ของร้าน (ชื่อไฟล์และลิงก์ยังเป็น Picky เพื่อให้เครื่องที่ติดตั้งแล้วอัปเดตต่อได้): **https://summell465-droid.github.io/picky-download/**
 
 - **Windows**: `Picky-Setup.exe` ติดตั้งแล้วอัปเดตเองทุกครั้งที่เปิด
 - **Android**: `Picky.apk`
