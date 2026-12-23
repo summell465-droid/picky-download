@@ -31,7 +31,7 @@
 
   <div class="card">
     <h1>นโยบายความเป็นส่วนตัวของแอป Tiner</h1>
-    <p class="muted">มีผลตั้งแต่ 3 ธันวาคม 2569</p>
+    <p class="muted">มีผลตั้งแต่ 23 ธันวาคม 2569</p>
 
     <h2>ผู้ให้บริการ</h2>
     <p>แอป Tiner ดำเนินการโดย TVP Shop ("ร้าน") สำหรับพนักงานและลูกค้าของร้าน</p>
@@ -39,12 +39,14 @@
     <h2>ข้อมูลที่เราเก็บ</h2>
     <ul>
       <li><b>บัญชี:</b> ชื่อที่แสดง อีเมล (ลูกค้า) รหัสพนักงาน (พนักงาน) รูปโปรไฟล์และรูปปก และ ID สำหรับเพิ่มเพื่อน</li>
-      <li><b>สิ่งที่คุณส่งในแอป:</b> ข้อความ รูป วิดีโอ ข้อความเสียง ไฟล์ GIF ตำแหน่ง (เฉพาะเมื่อคุณกดแชร์) การ์ดรายชื่อ โน้ต อัลบั้ม คอมเมนต์ โพล นัดหมาย และการกดอีโมจิ</li>
+      <li><b>สิ่งที่คุณส่งในแอป:</b> ข้อความ รูป วิดีโอ ข้อความเสียง ไฟล์ GIF ตำแหน่งที่คุณกดแชร์ การ์ดรายชื่อ โน้ต อัลบั้ม คอมเมนต์ โพล นัดหมาย และการกดอีโมจิ</li>
       <li><b>ประวัติการโทร:</b> ใครโทรหาใคร เวลา และระยะเวลา · <b>ไม่บันทึกเสียงหรือภาพของการโทร</b></li>
       <li><b>ข้อมูลเครื่อง:</b> รหัสสำหรับส่งการแจ้งเตือน (push token) ระบบปฏิบัติการ และเวอร์ชันของแอปที่ใช้ล็อกอิน</li>
       <li><b>ความปลอดภัย:</b> PIN (เก็บแบบเข้ารหัสทางเดียว) การยอมรับข้อตกลงการใช้งาน การรายงาน และการบล็อกผู้ใช้</li>
       <li><b>ลูกค้าที่ร้านผูกรหัสลูกค้าไว้:</b> บิลและยอดจากระบบของร้าน</li>
       <li><b>พนักงาน:</b> การแจ้งเตือนจากระบบงานของร้าน</li>
+      <li><b>พนักงานที่เข้างานในแอป:</b> เวลาเข้า/ออกงาน รูปที่ถ่ายตอนเข้า/ออกงาน และตำแหน่งตอนกดเข้างาน ส่งไปที่ระบบ HR ของร้าน · ระหว่างกะ ถ้าพนักงานกดยินยอม แอปส่งตำแหน่งขณะเปิดแอปอยู่ และหยุดเมื่อออกงาน</li>
+      <li><b>ห้องคุยเสียงและตาราง (พนักงาน):</b> ใครเข้าออกห้องเสียงและเวลา ข้อมูลในตารางและประวัติการแก้ · <b>ไม่บันทึกเสียงในห้อง</b></li>
       <li><b>บันทึกของผู้ดูแล:</b> การเปิดดูการสนทนา การลบข้อความ และการนำผู้ใช้ออกจากระบบ</li>
     </ul>
 
@@ -60,12 +62,13 @@
     <h2>ใครเห็นข้อมูลของคุณ</h2>
     <ul>
       <li>สมาชิกในห้องแชตเดียวกันเห็นสิ่งที่ส่งในห้องนั้น</li>
+      <li>ตำแหน่งพนักงานระหว่างกะ: ผู้จัดการร้านเท่านั้น</li>
       <li>ผู้ดูแลร้านสามารถตรวจสอบการสนทนาเพื่อความปลอดภัยและการทำงาน และทุกครั้งที่ตรวจสอบจะถูกบันทึกไว้</li>
       <li>ผู้ให้บริการที่ร้านใช้ดำเนินงานแอป เฉพาะเท่าที่จำเป็น:
         <ul>
           <li>Supabase: เก็บข้อมูลและไฟล์ (ภูมิภาคสิงคโปร์)</li>
           <li>Google Firebase Cloud Messaging และ Apple Push Notification service: ส่งการแจ้งเตือน</li>
-          <li>Cloudflare: ส่งต่อสัญญาณเสียงและภาพของการโทร</li>
+          <li>Cloudflare: ส่งต่อสัญญาณเสียงและภาพของการโทร และเสียงของห้องคุยเสียง</li>
           <li>KLIPY: ค้นหา GIF (ส่งเฉพาะคำค้น)</li>
           <li>Gmail: ส่งอีเมลรหัสยืนยัน</li>
         </ul>
@@ -76,6 +79,7 @@
     <h2>ระยะเวลาเก็บ</h2>
     <ul>
       <li>เราเก็บข้อความและไฟล์ไว้ตลอดระยะเวลาที่ให้บริการแอป</li>
+      <li>ตำแหน่งพนักงานระหว่างกะ: เก็บ 30 วันหลังจบกะ แล้วลบอัตโนมัติ</li>
       <li>เมื่อคุณลบบัญชี ข้อมูลส่วนตัว เช่น โปรไฟล์ การเป็นสมาชิกห้อง เพื่อน การกดอีโมจิ PIN ประวัติการโทร และรหัสแจ้งเตือน จะถูกลบ</li>
       <li>ข้อความที่คุณเคยส่งในห้องจะยังอยู่ให้สมาชิกอื่นเห็น โดยไม่แสดงชื่อคุณ</li>
     </ul>
@@ -102,12 +106,12 @@
 
   <div class="card" id="en" lang="en">
     <h1>Tiner Privacy Policy (summary in English)</h1>
-    <p class="muted">Effective 3 December 2026 · Tiner is the private chat app of TVP Shop for its staff and customers.</p>
+    <p class="muted">Effective 23 December 2026 · Tiner is the private chat app of TVP Shop for its staff and customers.</p>
     <ul>
-      <li><b>We collect:</b> account details (name, email or staff code, profile photos, friend ID); what you send (messages, photos, videos, voice messages, files, GIFs, locations you choose to share, notes, albums, comments, polls, events, reactions); call records (no call audio or video is recorded); push tokens, operating system and app version; your PIN (hashed), terms acceptance, reports and blocks; for linked customers, their bills and balances from the shop's system; for staff, alerts from the shop's systems; and logs of administrators viewing chats, removing messages and removing users.</li>
+      <li><b>We collect:</b> account details (name, email or staff code, profile photos, friend ID); what you send (messages, photos, videos, voice messages, files, GIFs, locations you choose to share, notes, albums, comments, polls, events, reactions); call records (no call audio or video is recorded); push tokens, operating system and app version; your PIN (hashed), terms acceptance, reports and blocks; for linked customers, their bills and balances from the shop's system; for staff, alerts from the shop's systems; for staff who check in with the app, their check-in and check-out times, the photos taken then and their location at check-in, sent to the shop's HR system, and, if they agree, their location during the shift while the app is open, until they check out; for staff voice rooms and sheets, who joined a voice room and when, the sheets' content and their edit history (voice rooms are not recorded); and logs of administrators viewing chats, removing messages and removing users.</li>
       <li><b>We use it</b> to run chat, calls and notifications, keep accounts safe, support the shop's work, and handle reports and content that breaks the terms of use. No ads, no selling of data, no tracking.</li>
-      <li><b>Who sees it:</b> members of the same chat. Shop administrators may review conversations for safety and operations; every review is logged. Service providers, only as needed: Supabase (hosting, Singapore), Google Firebase Cloud Messaging and Apple Push Notification service (notifications), Cloudflare (call relay), KLIPY (GIF search terms), Gmail (verification emails). We may disclose data where the law requires.</li>
-      <li><b>Retention:</b> messages and files are kept while the service runs. Deleting your account removes your personal data (profile, memberships, friends, reactions, PIN, call records, push tokens); messages you sent stay in their chats without your name.</li>
+      <li><b>Who sees it:</b> members of the same chat. Staff locations during a shift are seen only by the shop's managers. Shop administrators may review conversations for safety and operations; every review is logged. Service providers, only as needed: Supabase (hosting, Singapore), Google Firebase Cloud Messaging and Apple Push Notification service (notifications), Cloudflare (relay for calls and voice rooms), KLIPY (GIF search terms), Gmail (verification emails). We may disclose data where the law requires.</li>
+      <li><b>Retention:</b> messages and files are kept while the service runs. Staff locations during a shift are deleted automatically 30 days after the shift. Deleting your account removes your personal data (profile, memberships, friends, reactions, PIN, call records, push tokens); messages you sent stay in their chats without your name.</li>
       <li><b>Your rights:</b> access, correction, deletion and withdrawal of consent under Thailand's Personal Data Protection Act. Customers can delete their account in the app: Settings → "ลบบัญชี" (Delete account).</li>
       <li><b>Children:</b> not designed for children under 18.</li>
       <li><b>Contact:</b> <a href="mailto:jirayu.pue2542@gmail.com">jirayu.pue2542@gmail.com</a> (backup: <a href="mailto:wavewilson1999@gmail.com">wavewilson1999@gmail.com</a>), 10:00–19:00 Thailand time.</li>
